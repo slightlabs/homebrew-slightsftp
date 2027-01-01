@@ -1,9 +1,9 @@
 cask "slightsftp" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.22.4"
-  sha256 arm:   "019ef79fd25f4b6ba6814e5af7d09103160f20ed1d9b7bc3f103ce134ab057be",
-         intel: "794a70755b4153396da09d5ad182e58dd8b5e914e51b283ce7d52eb9a8d66c91"
+  version "1.23.0"
+  sha256 arm:   "c1b3588be7454ed8cec8d847140bdc5b9e0ae5136c20d782cb2b59b510d6bb56",
+         intel: "35c4ee0b0489e6f4007f307c33779eb388c862cf98b02a2b8573fbcac582b501"
 
   url "https://github.com/slightlabs/slightsftp/releases/download/v#{version}/SLightSFTP-#{version}-#{arch}.dmg"
   name "SLightSFTP"
